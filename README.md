@@ -2,7 +2,7 @@
 
 **Design visual perception experiments for SDR and HDR displays.**
 
-Preview the stimulus and trial sequence before running a study. Build a stimulus, choose what changes between trials, then rehearse and review the responses in the same app.
+Does a colored surround change how a gray patch looks? Do viewers prefer one HDR rendering of a scene? How small a luminance change can they detect? HDR Research App gives vision researchers and imaging teams one place to design those comparisons, control what changes between trials, and review the presented conditions alongside the responses.
 
 **macOS 26+ · Pre-beta showcase · No download yet**
 
@@ -44,25 +44,29 @@ Preview the stimulus and trial sequence before running a study. Build a stimulus
 
 </details>
 
-## What you can do
+## Questions you can investigate
 
-### Build the stimulus you need
+### How does the surrounding scene change appearance?
 
-Layer shapes, text, gratings, Gabor patches, images and video on reusable layouts. Set the color, requested luminance and size of individual objects. Compare surrounds in the quick color and lightness examples, or explore texture contrast and spatial frequency in the pattern examples.
+Keep a center patch fixed while swapping a bright and dark surround, then ask which center looks lighter. Reusable layouts let you hold color, luminance, size or position fixed while you vary the property you want to study. The bundled examples also show how to change a texture surround or compare Gabor patches with different stripe frequencies.
 
 ![Template Editor with a pink surround selected and its luminance and CIELAB controls beside the canvas.](media/00-editor.png)
 
-### Compare originals without building every pair by hand
+### Which rendering of a photo or clip do viewers prefer?
 
-Bring in image or video originals from files, folders or the Library. Review image pairs or trimmed video intervals, including both presentation orders, before applying the design. Here, three generated grayscale ramps produce six presentations.
+Compare two tone-mapping or highlight treatments of the same scene. Present stills side by side or compare trimmed clips in sequence. Generate pairs from files, folders or the Library, and show each pair in both orders so one treatment does not always appear on the left or first. The example below uses three generated ramps to make six ordered presentations.
 
 ![Six ordered pairs of three grayscale ramps in the comparison Grid, with the selected pair shown larger.](media/06-media.png)
 
-### Rehearse responses and measurements
+### When is a difference visible, and how strong does it look?
 
-Set up forced choice, preference, matching, yes/no detection or an ordered rating scale. Explore adaptive luminance trials with Staircase or QUEST in Pilot. For studies that need display measurements, Guided Measurement walks through selected targets and saves readings for review. **Test/demo** simulates a meter so you can rehearse that workflow without hardware.
+Ask viewers to pick the interval containing a target, report whether it appeared at all, or rate the strength of an effect on an ordered scale. If the question is how bright a test patch must be to look like a reference, let viewers adjust it in a matching task. For scored two-choice luminance Pilots, Staircase and QUEST adapt the next level to the answers so you can explore where detection becomes reliable.
 
-Screenshots illustrate the interface in SDR. Practice choices and simulated readings are for rehearsal. Calibrated display-output claims require measurements.
+### Does the display deliver the luminance the study calls for?
+
+For a study that depends on emitted light, use Guided Measurement to present selected targets and review meter readings alongside the requested values. For example, check a patch at the intended luminance before interpreting responses as a function of display output. **Test/demo** simulates the meter so you can practice capture and review without hardware.
+
+Screenshots show the interface in SDR. Bundled practice examples illustrate study design, and simulated readings illustrate the measurement workflow. Physical luminance and color depend on the display and viewing setup.
 
 ## What’s next
 
