@@ -1,8 +1,8 @@
 # HDR Research App
 
-**Design visual perception experiments for SDR and HDR displays.**
+**A macOS app for designing, rehearsing, and executing visual perception studies on SDR and HDR displays.**
 
-Does a colored surround change how a gray patch looks? Do viewers prefer one HDR rendering of a scene? How small a luminance change can they detect? HDR Research App gives vision researchers and imaging teams one place to design those comparisons, control what changes between trials, and review the presented conditions alongside the responses.
+Does a colored surround change how a gray patch looks? Do viewers prefer one HDR rendering of a scene? How small a luminance change can they detect? Vision researchers and imaging teams can control what changes between trials, rehearse the procedure in Pilot, then collect and review participant responses alongside the conditions presented.
 
 **macOS 26+ · Pre-beta showcase · No download yet**
 
