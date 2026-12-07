@@ -96,9 +96,9 @@ A logistic fit from simulated responses shows the estimated threshold and its co
 
 Use a **Colorimetry Research CR-250 spectroradiometer** to measure the light from a study target on the participant’s display.
 
-- **Measure luminance and color.** Guided Measurement links each eligible reading to its study condition and interval.
-- **Match a requested luminance.** For a 50 cd/m² patch, the app can adjust the display output and measure again to check your tolerance.
-- **Review or rehearse.** See the requested value, the setting applied to the display, and the meter reading together. Use **Test/demo** to try the workflow with simulated readings.
+- **Measure luminance and color.** Guided Measurement links each eligible reading to its study condition and interval. Use **Test/demo** to rehearse with simulated readings.
+- **Match your requested luminance.** For supported targets, the app adjusts the display setting and remeasures until the reading is within your tolerance or the app reports why it stopped.
+- **Review what the display emitted.** See the requested luminance, the applied setting, and the meter reading. Results label correction readings separately from measurements taken during the trial.
 - **Use your own images or clips.** Measure a separate uniform target in the study today. Measuring a selected region of the image or video itself is planned.
 
 Screenshots and illustrations on this page are in SDR. Display output in a study depends on the participant display and the viewing setup.
