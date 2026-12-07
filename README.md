@@ -6,49 +6,34 @@ Does a colored surround change how a gray patch looks? Do viewers prefer one HDR
 
 **macOS 26+ · Pre-beta showcase · No download yet**
 
-![Study Authoring in Dark mode. Two identical gray centers sit in teal and pink surrounds. The sequence is on the left and the participant question is on the right.](media/01-authoring.png)
-
-## From question to results
-
-**Can the same gray look different against two colors?** In this bundled practice Study, the two centers have identical authored values. The surrounds change across four comparisons, with a short neutral field before each group.
-
-1. **Design the comparison.** Open the color-context example and select a comparison Card. Switch between conditions to see the surrounds swap while the centers stay fixed.
-2. **See the order.** Open the Trial Storyboard to inspect the question, adaptation, stimulus and response steps. Run order shows where that comparison falls in the session.
-3. **Try the participant’s view.** Run a Pilot and choose the small gray square that looks redder. Then reopen **Sessions and Results** to review the choices next to the conditions. There’s no correct answer in this practice Study.
-
-<details>
-<summary>Watch the 17-second walkthrough</summary>
-
-![Five screenshots show the color Study in Authoring, the Storyboard, the participant question, a live Pilot comparison and four valid choices in saved results.](media/workflow.gif)
-
-</details>
-
-<details>
-<summary>Browse the walkthrough screenshots</summary>
-
-**Trial Storyboard** · Inspect the stimulus step and its timing in context.
-
-![The Storyboard shows the selected stimulus, the pre-trial wait and the response step.](media/02-storyboard.png)
-
-**Participant question** · Read the prompt and response keys before the scene appears.
-
-![The Pilot shows the question, “Which small gray square looks redder?” and the two response keys.](media/03-instructions.png)
-
-**Pilot** · Choose one of the two gray centers as the response window opens.
-
-![An inline Pilot presents two gray squares in colored surrounds. The operator panel shows that the response keys are active.](media/04-pilot.png)
-
-**Saved review** · Four practice choices and two timed neutral fields appear in presentation order.
-
-![Sessions and Results shows the four valid choices and two timed adaptation entries from the saved rehearsal.](media/05-results.png)
-
-</details>
+[Template tools](#build-a-reusable-stimulus-template) · [Image and video](#compare-still-images-and-video) · [Research tasks and analysis](#research-tasks-and-analysis) · [Display measurement](#measure-what-reaches-the-participant)
 
 ## Build a reusable stimulus template
 
-Build a scene in the **Template Editor** with layered shapes, text, patterns, or media frames. Set luminance in cd/m², edit color in CIELAB, and size supported objects in millimetres or degrees of visual angle. Reuse one template across conditions. Keep a center patch fixed while changing its surround, or vary Gabor spatial frequency at fixed contrast. Add instructions, adaptation fields, and breaks in the study sequence.
+Start with a blank canvas or adapt a saved layout. Add the objects you need, arrange them on the canvas, and edit their properties in one inspector. The same editor works for an isolated detection target, a textured surround, or a frame for comparing your own images.
 
-![Template Editor with a pink surround selected and its luminance and CIELAB controls beside the canvas.](media/00-editor.png)
+- **Stimulus objects.** Layer circles, squares, text, and image or video frames. Apply solid fills, Gabor patterns, checkerboards, linear or radial gradients, concentric rings, and noise.
+- **Pattern controls.** Set Gabor frequency, envelope, orientation, phase, and contrast. Use cycles per degree for angular stimuli and independent colors for supported two-color patterns.
+- **Color and luminance.** Specify color in Display P3 RGB, CIE xyY, CIELAB, ICtCp, JzAzBz, or JzCzHz. Set luminance in cd/m² where the color mode supports a separate luminance control.
+- **Real size and visual angle.** Size stimuli relative to the canvas, in millimetres on the participant’s display, or in degrees of visual angle (degVA). Calibrate the display’s physical scale with a ruler and enter the participant’s eye-to-screen distance for angular sizing.
+- **Canvas and reuse.** Set a preset or custom canvas ratio. Reuse the layout across conditions and choose which objects stay fixed, vary, or act as response targets.
+
+![Template Editor in Dark mode with a solid circle, a selected Gabor, a checkerboard, a noise mask, concentric rings, and a color gradient. The inspector shows the Gabor’s luminance, frequency, contrast, and envelope.](media/template-editor-pattern-gallery.jpg)
+
+## From a template to a study
+
+Start a study from a saved template, or attach it to a card alongside other layouts. Add conditions, timing, adaptation fields, and response tasks. Review the planned sequence in the **Trial Storyboard**, rehearse in **Pilot**, and revisit the saved responses.
+
+In this color-context study, one template supplies two gray centers and their surrounds. Four comparisons hold the centers fixed while changing the surrounding colors, with a brief neutral field before each group.
+
+![Study Authoring in Dark mode. Two gray centers sit in teal and pink surrounds, with the trial sequence next to the preview.](media/01-authoring.png)
+
+<details>
+<summary>See the 16-second app demo</summary>
+
+![A short app demo shows the Template Editor’s pattern gallery, a color-context study in Trial Storyboard, a live Pilot comparison, and the saved practice responses.](media/workflow.gif)
+
+</details>
 
 ## Compare still images and video
 
