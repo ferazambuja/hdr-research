@@ -94,9 +94,12 @@ A logistic fit from simulated responses shows the estimated threshold and its co
 
 ## Measure what reaches the participant
 
-Connect a **Colorimetry Research CR-250 spectroradiometer** over USB serial to characterize the display and measure spot luminance, chromaticity, and XYZ. **Guided Measurement** connects eligible rendered targets to their study conditions and intervals. For a requested 50 cd/m² patch, closed-loop correction can adjust display drive and remeasure to check the study’s tolerance. Review the requested value, applied command, and meter reading side by side. **Test/demo** simulates the meter for rehearsal.
+Use a **Colorimetry Research CR-250 spectroradiometer** to measure the light from a study target on the participant’s display.
 
-Today you can present your own images or clips in a study with a declared uniform measurement target. A planned extension would let you designate a region of the study image or video itself as the target and check its output against a requested value. This requires a defined meter footprint and sampling method. Physical CR-250 qualification is ongoing.
+- **Measure luminance and color.** Guided Measurement links each eligible reading to its study condition and interval.
+- **Match a requested luminance.** For a 50 cd/m² patch, the app can adjust the display output and measure again to check your tolerance.
+- **Review or rehearse.** See the requested value, the setting applied to the display, and the meter reading together. Use **Test/demo** to try the workflow with simulated readings.
+- **Use your own images or clips.** Measure a separate uniform target in the study today. Measuring a selected region of the image or video itself is planned.
 
 Screenshots and illustrations on this page are in SDR. Display output in a study depends on the participant display and the viewing setup.
 
