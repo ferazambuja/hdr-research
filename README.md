@@ -44,29 +44,61 @@ Does a colored surround change how a gray patch looks? Do viewers prefer one HDR
 
 </details>
 
-## Questions you can investigate
+## Build a reusable stimulus template
 
-### How does the surrounding scene change appearance?
-
-Keep a center patch fixed while swapping a bright and dark surround, then ask which center looks lighter. Reusable layouts let you hold color, luminance, size or position fixed while you vary the property you want to study. The bundled examples also show how to change a texture surround or compare Gabor patches with different stripe frequencies.
+Build a scene in the **Template Editor** with layered shapes, text, patterns, or media frames. Set luminance in cd/m², edit color in CIELAB, and size supported objects in millimetres or degrees of visual angle. Reuse one template across conditions. Keep a center patch fixed while changing its surround, or vary Gabor spatial frequency at fixed contrast. Add instructions, adaptation fields, and breaks in the study sequence.
 
 ![Template Editor with a pink surround selected and its luminance and CIELAB controls beside the canvas.](media/00-editor.png)
 
-### Which rendering of a photo or clip do viewers prefer?
+## Compare still images and video
 
-Compare two tone-mapping or highlight treatments of the same scene. Present stills side by side or compare trimmed clips in sequence. Generate pairs from files, folders or the Library, and show each pair in both orders so one treatment does not always appear on the left or first. The example below uses three generated ramps to make six ordered presentations.
+Use your own media in a custom template or a starter layout. Add files, a folder, or Library originals. Group versions by scene, generate comparison sets, and review their position or interval order.
 
-![Six ordered pairs of three grayscale ramps in the comparison Grid, with the selected pair shown larger.](media/06-media.png)
+**Still photographs.** Does highlight roll-off change preference for the same scene? Compare two versions of one HDR photograph with a 100 or 400 cd/m² RGB channel ceiling, side by side or in sequence. Both panels use the same SDR preview curve. [Source photograph by Aaron Rust, CC0](https://github.com/aaron-rust/hdr-sample-images/blob/df0d5df406ad0dbe2124d6f2a3700fe73dd3ead7/image_gallery_hdr_sdr_raw_png_avif_jpeg/01_PNG/HDR_LIGHTROOM_BT.2020_PQ_16BIT_LOSSLESS/IMAGE_007.png)
 
-### When is a difference visible, and how strong does it look?
+![The same woodland photo under two highlight treatments. The sun and surrounding flare are brighter in the right-hand preview.](media/hdr-woodland-still-comparison.jpg)
 
-Ask viewers to pick the interval containing a target, report whether it appeared at all, or rate the strength of an effect on an ordered scale. If the question is how bright a test patch must be to look like a reference, let viewers adjust it in a matching task. For scored two-choice luminance Pilots, Staircase and QUEST adapt the next level to the answers so you can explore where detection becomes reliable.
+**Video clips.** Compare the bundled synthetic **Moving highlight** SDR and HLG clips with identical trims and both interval orders. The filmstrip shows the motion in the SDR clip.
 
-### Does the display deliver the luminance the study calls for?
+![A white disk moves from left to right over a gradient and four reference patches across three frames from a synthetic video.](media/moving-highlight-filmstrip.png)
 
-For a study that depends on emitted light, use Guided Measurement to present selected targets and review meter readings alongside the requested values. For example, check a patch at the intended luminance before interpreting responses as a function of display output. **Test/demo** simulates the meter so you can practice capture and review without hardware.
+<details>
+<summary>See the image comparison editor</summary>
 
-Screenshots show the interface in SDR. Bundled practice examples illustrate study design, and simulated readings illustrate the measurement workflow. Physical luminance and color depend on the display and viewing setup.
+![The comparison Grid shows six ordered pairs of three synthetic grayscale ramps, with one pair selected.](media/06-media.png)
+
+</details>
+
+## Research tasks and analysis
+
+| Task in the current build | What you can investigate |
+| --- | --- |
+| **Spatial n-alternative forced choice (nAFC) and temporal AFC** | Ask which location or interval contains the target. Use 2AFC or larger spatial choice sets and fit logistic or Weibull psychometric functions to eligible scored data. |
+| **Directional comparison** | Ask which stimulus looks brighter or stronger. Estimate the point of subjective equality (PSE) and just-noticeable difference (JND) from the test-versus-reference choices. |
+| **Image and video preference** | Ask which rendering a viewer prefers. See choice counts and fit Bradley–Terry or Thurstone models for pairs, or a Luce model for larger eligible sets. |
+| **Yes/no detection** | Mix signal and catch trials to estimate hit and false-alarm rates, sensitivity (d′), and response criterion. |
+| **Ordinal ratings** | Collect ordered judgments of qualities like perceived contrast. Review frequencies and fit ordinal models with optional participant or item random intercepts. |
+| **Matching and adjustment** | Let participants adjust a property until it matches a reference. Review the final values and the adjustment history. |
+| **Adaptive threshold Pilots** | Use Staircase or QUEST for scored spatial 2AFC with one luminance endpoint. Each response informs the next level. Review the saved trajectory and threshold estimate. |
+
+Review choices alongside the conditions and alternatives presented. Export supported trial and results tables to CSV and analyses to JSON for R or Python. Formal runs can produce a portable **Evidence Bundle** with the frozen study, schedule, stimulus definitions, responses, and applicable measurements. Planned extensions include longer media sequences, ties, and additional media rating methods.
+
+<details>
+<summary>See a saved threshold fit</summary>
+
+A logistic fit from simulated responses shows the estimated threshold and its confidence interval, with JSON and CSV export.
+
+![Saved psychometric fit in Dark mode with a response curve, confidence interval, and JSON and CSV export controls.](media/psychometric-fit-simulated.png)
+
+</details>
+
+## Measure what reaches the participant
+
+Connect a **Colorimetry Research CR-250 spectroradiometer** over USB serial to characterize the display and measure spot luminance, chromaticity, and XYZ. **Guided Measurement** connects eligible rendered targets to their study conditions and intervals. For a requested 50 cd/m² patch, closed-loop correction can adjust display drive and remeasure to check the study’s tolerance. Review the requested value, applied command, and meter reading side by side. **Test/demo** simulates the meter for rehearsal.
+
+Today you can present your own images or clips in a study with a declared uniform measurement target. A planned extension would let you designate a region of the study image or video itself as the target and check its output against a requested value. This requires a defined meter footprint and sampling method. Physical CR-250 qualification is ongoing.
+
+Screenshots and illustrations on this page are in SDR. Display output in a study depends on the participant display and the viewing setup.
 
 ## What’s next
 
