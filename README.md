@@ -6,17 +6,17 @@ Build reusable stimuli from shapes, patterns, images, and video. Decide what var
 
 **macOS 26+ · In development**
 
-[Template tools](#build-a-reusable-stimulus-template) · [Image and video](#compare-still-images-and-video) · [Research tasks and analysis](#research-tasks-and-analysis) · [Display measurement](#measure-what-reaches-the-participant) · [Availability](#availability)
+[Template tools](#build-a-reusable-stimulus-template) · [Display setup](#present-on-the-display-you-choose) · [Image and video](#compare-still-images-and-video) · [Research tasks and analysis](#research-tasks-and-analysis) · [Display measurement](#measure-what-reaches-the-participant) · [Availability](#availability)
 
 ## Build a reusable stimulus template
 
-Start with a blank canvas or adapt a saved layout. Add the objects you need, arrange them on the canvas, and edit their properties in one inspector. The same editor works for an isolated detection target, a textured surround, or a frame for comparing your own images.
+Start with a blank template or adapt a saved one. Arrange the objects in the Template Editor and edit their properties in one inspector. The same editor works for an isolated detection target, a textured surround, or a frame for comparing your own images.
 
 - **Stimulus objects.** Layer circles, squares, text, and image or video frames. Apply solid fills, Gabor patterns, checkerboards, linear or radial gradients, concentric rings, and noise.
 - **Pattern controls.** Set Gabor frequency, envelope, orientation, phase, and contrast. Use cycles per degree for angular stimuli and independent colors for supported two-color patterns.
 - **Color and luminance.** Specify color in Display P3 RGB, CIE xyY, CIELAB, ICtCp, JzAzBz, or JzCzHz. Set luminance in cd/m² where the color mode supports a separate luminance control.
-- **Real size and visual angle.** Size stimuli relative to the canvas, in millimetres on the participant’s display, or in degrees of visual angle (degVA). Calibrate the display’s physical scale with a ruler and enter the participant’s eye-to-screen distance for angular sizing.
-- **Canvas and reuse.** Set a preset or custom canvas ratio. Reuse the layout across conditions and choose which objects stay fixed, vary, or act as response targets.
+- **Size units.** Size objects relative to the stimulus area, in millimetres on the screen, or in degrees of visual angle (degVA).
+- **Reuse a template.** Attach the same saved layout to multiple study cards. In each card, choose which objects stay fixed, vary by condition, or serve as response targets.
 
 ![Template Editor in Dark mode with the Add objects palette open. A Gabor, checkerboard, concentric rings, and other stimuli sit on the alignment grid beside color, sizing, and position controls.](media/template-editor-pattern-gallery.jpg)
 
@@ -34,6 +34,15 @@ In this color-context study, one template supplies two gray centers and their su
 ![A short app demo shows the Template Editor’s pattern gallery, a color-context study in Trial Storyboard, a live Pilot comparison, and the saved practice responses.](media/workflow.gif)
 
 </details>
+
+## Present on the display you choose
+
+Use one screen or choose a separate fullscreen participant display. At a two-screen desk, the participant can see the stimuli on an external SDR or HDR display while the researcher monitors the session on the Mac.
+
+- **Frame the template.** The canvas is the stimulus area inside a template. Choose a preset or custom aspect ratio, then preserve that frame with space around it as needed, or let the layout use the whole presentation area. Relative sizes and positions follow the chosen area.
+- **Keep the intended size.** A 20 mm target uses the selected display’s calibrated pixel density, so it can keep its width across screens with different resolutions and physical sizes. Angular sizing also uses the participant’s eye-to-screen distance.
+
+Preview a connected display or enter a planned display’s resolution and dimensions. Before collecting data, ruler-check the participant display, including after an external display mode change. A physically sized target can be clipped if the presentation area is too small.
 
 ## Compare still images and video
 
