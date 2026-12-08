@@ -1,12 +1,12 @@
 # HDR Research App
 
-**A macOS app for designing, rehearsing, and executing visual perception studies on SDR and HDR displays.**
+**HDR Research App is a macOS application for designing, rehearsing, and running visual perception studies on SDR and HDR displays.**
 
-Does a colored surround change how a gray patch looks? Do viewers prefer one HDR rendering of a scene? How small a luminance change can they detect? Vision researchers and imaging teams can control what changes between trials, rehearse the procedure in Pilot, then collect and review participant responses alongside the conditions presented.
+Build reusable stimuli from shapes, patterns, images, and video. Decide what varies across trials, how it’s presented, and how participants respond. Review the design, responses, and applicable display measurements together for analysis and export.
 
-**macOS 26+ · Pre-beta showcase · No download yet**
+**macOS 26+ · In development**
 
-[Template tools](#build-a-reusable-stimulus-template) · [Image and video](#compare-still-images-and-video) · [Research tasks and analysis](#research-tasks-and-analysis) · [Display measurement](#measure-what-reaches-the-participant)
+[Template tools](#build-a-reusable-stimulus-template) · [Image and video](#compare-still-images-and-video) · [Research tasks and analysis](#research-tasks-and-analysis) · [Display measurement](#measure-what-reaches-the-participant) · [Availability](#availability)
 
 ## Build a reusable stimulus template
 
@@ -22,7 +22,7 @@ Start with a blank canvas or adapt a saved layout. Add the objects you need, arr
 
 ## From a template to a study
 
-Start a study from a saved template, or attach it to a card alongside other layouts. Add conditions, timing, adaptation fields, and response tasks. Review the planned sequence in the **Trial Storyboard**, rehearse in **Pilot**, and revisit the saved responses.
+Start a study from a saved template, or attach it to a card alongside other layouts. Add conditions, timing, adaptation fields, and response tasks. Inspect the sequence in **Trial Storyboard** and rehearse in **Pilot**. The saved trial order and randomization seed help you reconstruct a session. Practice responses stay available for review and are excluded from research analysis.
 
 In this color-context study, one template supplies two gray centers and their surrounds. Four comparisons hold the centers fixed while changing the surrounding colors, with a brief neutral field before each group.
 
@@ -79,7 +79,7 @@ A logistic fit from simulated responses shows the estimated threshold and its co
 
 ## Measure what reaches the participant
 
-Use a **Colorimetry Research CR-250 spectroradiometer** to measure the light from a study target on the participant’s display.
+Use a **Colorimetry Research CR-250 spectroradiometer** to compare the light a study target calls for with the light the participant’s display emits.
 
 - **Measure luminance and color.** Guided Measurement links each eligible reading to its study condition and interval. Use **Test/demo** to rehearse with simulated readings.
 - **Match your requested luminance.** For supported targets, the app adjusts the display setting and remeasures until the reading is within your tolerance or the app reports why it stopped.
@@ -88,10 +88,14 @@ Use a **Colorimetry Research CR-250 spectroradiometer** to measure the light fro
 
 Screenshots and illustrations on this page are in SDR. Display output in a study depends on the participant display and the viewing setup.
 
+## Availability
+
+HDR Research App is in development. Release notes and downloads will appear here when available.
+
 ## What’s next
 
 - **First-use workflow.** Make it easier to create a first Study, understand checks, and recover from interruptions. Improve layout and keyboard access across window sizes.
 - **Display and instrument qualification.** Verify HDR presentation timing, calibration, meter capture and saved research results on selected hardware.
 - **First external builds.** Prepare an installable app, a getting-started guide and a clear list of supported displays and instruments.
 
-Developed by **Fernando Voltolini de Azambuja**.
+Developed by **Fernando Voltolini de Azambuja**. [Engineering case study](https://ferazambuja.github.io/hdr-platform/)
