@@ -18,7 +18,7 @@ Start with a blank canvas or adapt a saved layout. Add the objects you need, arr
 - **Real size and visual angle.** Size stimuli relative to the canvas, in millimetres on the participant’s display, or in degrees of visual angle (degVA). Calibrate the display’s physical scale with a ruler and enter the participant’s eye-to-screen distance for angular sizing.
 - **Canvas and reuse.** Set a preset or custom canvas ratio. Reuse the layout across conditions and choose which objects stay fixed, vary, or act as response targets.
 
-![Template Editor in Dark mode with a solid circle, a selected Gabor, a checkerboard, a noise mask, concentric rings, and a color gradient. The inspector shows the Gabor’s luminance, frequency, contrast, and envelope.](media/template-editor-pattern-gallery.jpg)
+![Template Editor in Dark mode with the Add objects palette open. A Gabor, checkerboard, concentric rings, and other stimuli sit on the alignment grid beside color, sizing, and position controls.](media/template-editor-pattern-gallery.jpg)
 
 ## From a template to a study
 
